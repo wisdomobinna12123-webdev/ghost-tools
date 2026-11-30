@@ -16,4 +16,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://your-domain.com/sitemap.xml
+Sitemap: https://ghosttools-101.vercel.app/sitemap.xml

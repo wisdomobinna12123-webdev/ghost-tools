@@ -1,0 +1,21 @@
+# Ghost Tools
+
+> Ghost Tools is a free collection of 20 browser-based tools for developers and creators. No sign-up required. All tools run in the browser.
+
+## Tools
+
+- JSON Formatter: Format, validate and beautify JSON
+- QR Code Generator: Create QR codes instantly
+- Image Compressor: Compress images without losing quality
+- Folder Structure Generator: Create project folder structures
+- Password Generator: Generate secure passwords
+- Word Counter: Count words and characters
+- Color Picker: Pick and convert colors
+- Base64 Encoder / Decoder: Encode and decode Base64
+
+## Details
+
+- Website: https://ghosttools-101.vercel.app/
+- Price: Free
+- Sign-up: Not required
+- Works on: Mobile and Desktop
