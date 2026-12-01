@@ -9,7 +9,7 @@ const serverEntry = path.join(root, "dist-server/entry-server.js");
 const { render } = await import(pathToFileURL(serverEntry).href);
 
 const routes = ["/", ...tools.map((tool) => `/tool/${tool.slug}`)];
-const origin = (process.env.VITE_SITE_URL || "https://your-domain.com").replace(/\/$/, "");
+const origin = (process.env.VITE_SITE_URL || "https://ghosttools-101.vercel.app").replace(/\/$/, "");
 
 function escape(value) {
   return String(value)

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 5173",
-    "build": "VITE_SITE_URL=${VITE_SITE_URL:-https://your-domain.com} vite build && VITE_SITE_URL=${VITE_SITE_URL:-https://your-domain.com} vite build --ssr src/entry-server.jsx --outDir dist-server && VITE_SITE_URL=${VITE_SITE_URL:-https://your-domain.com} node scripts/prerender.js && VITE_SITE_URL=${VITE_SITE_URL:-https://your-domain.com} node scripts/generate-sitemap.js",
+    "build": "VITE_SITE_URL=${VITE_SITE_URL:-https://ghosttools-101.vercel.app} vite build && VITE_SITE_URL=${VITE_SITE_URL:-https://ghosttools-101.vercel.app} vite build --ssr src/entry-server.jsx --outDir dist-server && VITE_SITE_URL=${VITE_SITE_URL:-https://ghosttools-101.vercel.app} node scripts/prerender.js && VITE_SITE_URL=${VITE_SITE_URL:-https://ghosttools-101.vercel.app} node scripts/generate-sitemap.js",
     "preview": "vite preview --host 0.0.0.0 --port 4173"
   },
   "dependencies": {

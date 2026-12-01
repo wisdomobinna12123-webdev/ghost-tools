@@ -7,7 +7,7 @@ import { siteOrigin } from "../utils/site.js";
  * @param {{ tool: import("../data/tools.js").Tool, children: import("react").ReactNode }} props
  */
 export function ToolLayout({ tool, children }) {
-  const origin = siteOrigin() || "https://your-domain.com";
+  const origin = siteOrigin() || "https://ghosttools-101.vercel.app";
   const jsonLd = [
     {
       "@context": "https://schema.org",

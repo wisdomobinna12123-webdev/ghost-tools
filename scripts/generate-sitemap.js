@@ -3,7 +3,7 @@ import path from "node:path";
 import { tools } from "../src/data/tools.js";
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
-const origin = (process.env.VITE_SITE_URL || "https://your-domain.com").replace(/\/$/, "");
+const origin = (process.env.VITE_SITE_URL || "https://ghosttools-101.vercel.app").replace(/\/$/, "");
 const paths = ["/", ...tools.map((tool) => `/tool/${tool.slug}`)];
 const body = [
   '<?xml version="1.0" encoding="UTF-8"?>',
